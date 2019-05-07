@@ -1,4 +1,4 @@
-C++ Addons 的机制 js 和 c++ 互相调用，传递参数或返回结果，需要做类型转换 js -> v8 、v8 -> C、V8-> js
+C++ Addons 的机制 js 和 c++ 互相调用，传递参数或返回结果，需要做类型转换 `js -> v8 、v8 -> C、V8-> js`
 
 ```c++
 #include <node.h>
