@@ -86,5 +86,5 @@ Post Script 非常适合制作学术论文插图，因为在很多顶尖学术�
 
 [PostScript](https://baike.baidu.com/item/PostScript/2192822?fr=aladdin)
 
-[Encapsulated PostScript](https://baike.baidu.com/item/Encapsulated PostScript)
+[Encapsulated PostScript](https://baike.baidu.com/item/EncapsulatedPostScript)
 
